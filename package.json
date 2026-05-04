@@ -1,0 +1,16 @@
+{
+  "name": "express-api-app",
+  "version": "1.0.0",
+  "description": "Simple Express API for AWS deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
